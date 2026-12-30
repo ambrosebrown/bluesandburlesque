@@ -3,9 +3,9 @@
 <html lang="en">
 <head>
     <link rel="stylesheet" href="styles.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blues and Burlesque</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blues and Burlesque</title>
 
 <style>
 html, body {
@@ -28,23 +28,25 @@ html, body {
     justify-content: center;
 }
 
-/* BUTTON HOLDER — positioned 2/3 down */
+/* BUTTON HOLDER */
 .buttons {
     position: absolute;
     top: 66vh;
     left: 50%;
     transform: translateX(-50%);
     display: flex;
-    gap: 30px;
+    gap: 22px;
     justify-content: center;
     align-items: center;
     width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
 }
 
 /* BUTTONS */
 .buttons a img {
-    width: 200px;
-    max-width: 22vw;
+    width: 180px;
+    max-width: 18vw;
     height: auto;
     transition: transform 0.2s ease;
 }
@@ -57,7 +59,6 @@ html, body {
 /* MOBILE STYLES */
 @media (max-width: 768px) {
 
-    /* Clip 30% from LEFT side */
     .page {
         background-position: 75% center;
     }
@@ -68,7 +69,6 @@ html, body {
         gap: 22px;
         padding: 0 12px;
         width: 100%;
-        box-sizing: border-box;
     }
 
     .buttons a {
@@ -90,6 +90,11 @@ html, body {
 <div class="page">
 
     <div class="buttons">
+
+        <a href="https://in.bookmyshow.com/events/blues-and-burlesque-greatest-bits-mumbai-fringe/etf8r56z9g">
+            <img src="mumbai.png" alt="Mumbai Tickets">
+        </a>
+
         <a href="https://adelaidefringe.com.au/fringetix/blues-and-burlesque-greatest-bits-af2027">
             <img src="adelaide.png" alt="Adelaide Tickets">
         </a>
@@ -105,15 +110,16 @@ html, body {
         <a href="https://www.instagram.com/bluesandburlesque_uk/">
             <img src="followus.png" alt="Follow Us">
         </a>
+
     </div>
 
-   <a class="mailing-list-banner"
-   href="https://preview.mailerlite.io/forms/2734474/203487562584557206/share"
-   target="_blank"
-   rel="noopener"
-   aria-label="Join our mailing list">
-  Join Our Mailing List
-</a>
+    <a class="mailing-list-banner"
+       href="https://preview.mailerlite.io/forms/2734474/203487562584557206/share"
+       target="_blank"
+       rel="noopener"
+       aria-label="Join our mailing list">
+        Join Our Mailing List
+    </a>
 
 </div>
 
